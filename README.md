@@ -4,17 +4,17 @@ El objetivo de este proyecto fue preparar un análisis que muestra prioridades d
 SQL, Limpieza de Datos, Análisis de Datos, Visualización de Datos
 
 # Preguntas a resolver
-¿En qué mercados se generan más ingresos y rentabilidad para decidir dónde invertir el presupuesto?
-¿Cuánto estamos ganando por país?
-¿Qué tan rentable es cada mercado considerando los gastos de marketing?
+- ¿En qué mercados se generan más ingresos y rentabilidad para decidir dónde invertir el presupuesto?
+- ¿Cuánto estamos ganando por país?
+- ¿Qué tan rentable es cada mercado considerando los gastos de marketing?
 
 # Metodologia
-Exploración inicial: exploración de los datasets a utilizar, identificación de columnas clave.
-Unificación de la información: Navegar un esquema relacional y escribir JOINs para combinar tablas.
-Limpieza de datos: Extraer, filtrar y limpiar datos con SQL (manejo de NULLs, casting de tipos, estandarización de categorías).
-Calculo de indicadores financieros clave: ingresos, costos, beneficio bruto, margen y ROI.
-Validación y control de calidad (QA): comprobaciones de totales y márgenes.
-Informe ejecutivo: metodologia usada contexto → Hallazgo → Implicación (C→F→I).
+- Exploración inicial: exploración de los datasets a utilizar, identificación de columnas clave.
+- Unificación de la información: Navegar un esquema relacional y escribir JOINs para combinar tablas.
+- Limpieza de datos: Extraer, filtrar y limpiar datos con SQL (manejo de NULLs, casting de tipos, estandarización de categorías).
+- Calculo de indicadores financieros clave: ingresos, costos, beneficio bruto, margen y ROI.
+- Validación y control de calidad (QA): comprobaciones de totales y márgenes.
+- Informe ejecutivo: metodologia usada contexto → Hallazgo → Implicación (C→F→I).
 
 # Conclusiones
 - Se trabajo con 5 tablas diferentes para resumir la información de la tabla final, se busco calcular por pais el ingreso y costo total de cada uno al igual que la inversion total de marketing, para luego calcular los KPIS financieros.
